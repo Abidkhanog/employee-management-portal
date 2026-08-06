@@ -102,3 +102,5 @@ There are three separate `.env.example` files, each for a different context:
 
 Copy each to `.env` in the same folder and fill in real values. None of
 the `.env` files are committed to version control.
+
+Author : Abidkhanog
